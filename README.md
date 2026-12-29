@@ -25,7 +25,7 @@ La aplicación solo responde de las palabras de su banco: en ellas corrige y val
 - Se encorcheta, no se guioniza. Cada par de corchetes es un paso de la formación y se lee de dentro hacia fuera; la única excepción es el interfijo.
 - Solo se segmentan morfemas, salvo los interfijos y la vocal de enlace que une dos bases. La marca de palabra y la vocal fijada no se segmentan: se explican en la nota.
 - La *-r* del infinitivo y la *-d-* del participio se rotulan TAM. Las formas no personales carecen de número y persona.
-- El proceso se denomina siempre «derivación», sea el afijo prefijo o sufijo. Si hay varios pasos, se indica doble o triple derivación.
+- El proceso se denomina siempre «derivación», con independencia de que sea por sufijación o por prefijación. Si hay varios sufijos y/o prefijos, se indica doble o triple derivación.
 - El derivado se denomina deverbal, denominal o deadjetival según la categoría de su base, sea sustantivo, adjetivo o verbo.
 - El término «parasíntesis» se reserva para el prefijo y el sufijo que se unen a la vez. Si no hay sufijo, la vocal temática convierte la base en verbo.
 - Referencias: NGLE y GTG de la RAE; Santiago Alcoba, en la GDLE; Soledad Varela, *Morfología léxica*. Cuando el banco se aparta de alguna de ellas, lo indica.
