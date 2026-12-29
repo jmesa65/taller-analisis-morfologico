@@ -1,5 +1,7 @@
 # Taller de análisis morfológico
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25762720.svg)](https://doi.org/10.5281/zenodo.25762720)
+
 Aplicación interactiva de un solo archivo HTML para que el alumnado de Bachillerato analice palabras con andamiaje: pistas, ayuda teórica, avisos, listas de cotejo y progreso guardado en el navegador.
 
 Creada por Joaquín Mesa con ayuda de IA (nivel 4 del [MIAE](https://jjdeharo.github.io/miae/v2.1/es/#nivel-4) de Juan José de Haro).
