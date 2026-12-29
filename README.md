@@ -16,7 +16,7 @@ Al terminar, la revisión permite repasar el análisis, descargarlo en `.txt` y 
 
 ## Banco de palabras
 
-`banco morfologico.md` recoge las 75 palabras del banco con su análisis anotado: nivel de dificultad, corchetes, formantes, proceso y nota. Lo preceden 17 convenciones que explican los criterios y sus fuentes, de modo que también puede leerse como una breve guía de morfología del español.
+`banco_morfologico.md` recoge las 75 palabras del banco con su análisis anotado: nivel de dificultad, corchetes, formantes, proceso y nota. Lo preceden 17 convenciones que explican los criterios y sus fuentes, de modo que también puede leerse como una breve guía de morfología del español.
 
 La aplicación solo responde de las palabras de su banco: en ellas corrige y valida. En una palabra propia guía el análisis y comprueba su coherencia, pero no puede afirmar que sea correcto. Ese análisis debe contrastarse con fuentes externas: el tutor de IA y/o el profesor.
 
